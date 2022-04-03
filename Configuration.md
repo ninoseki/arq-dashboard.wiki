@@ -1,4 +1,4 @@
-Configuration should be stored in environment variables, or in a ".env" file.  
+Configuration should be stored in environment variables, or in a `.env` file.  
 
 ## Configuration items
 
