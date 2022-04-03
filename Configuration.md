@@ -1,5 +1,7 @@
 Configuration should be stored in environment variables, or in a ".env" file.  
 
+## Configuration items
+
 | Name                          | Type                       | Desc.                                                          | Default                  |
 |-------------------------------|----------------------------|----------------------------------------------------------------|--------------------------|
 | ARQ_DASHBOARD_REDIS_URL       | `str` (`DatabaseURL`)      | Default Redis URL (Redis URL of the default query)             | `redis://localhost:6379` |
@@ -8,7 +10,7 @@ Configuration should be stored in environment variables, or in a ".env" file.
 | ARQ_DESERIALIZER              | `Optional[Deserializer]`   | Function that deserializes bytes into Python objects.          | `None`                   |
 | ARQ_QUEUES                    | `Dict[str, RedisSettings]` |                                                                |                          |
 
-## ARQ_QUEUES
+### ARQ_QUEUES
 
 `ARQ_QUEUES` (`Dict[str, RedisSettings]`) is a dict mapping a queue name to a Redis settings.
 
@@ -30,7 +32,7 @@ You can add a queue by updating this variable.
 settings.ARQ_QUEUES["another.queue"] = RedisSettings(host="localhost", port=6379)
 ```
 
-## ARQ_DESERIALIZER
+### ARQ_DESERIALIZER
 
 `ARQ_DESERIALIZER` (`Optional[Deserializer]`) is a function deserializes bytes into Python object. Defaults to `pickle.loads`.
 
