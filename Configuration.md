@@ -1,5 +1,3 @@
-# Configuration
-
 | Name                          | Type                       | Desc.                                                          | Default                  |
 |-------------------------------|----------------------------|----------------------------------------------------------------|--------------------------|
 | ARQ_DASHBOARD_REDIS_URL       | `str` (`DatabaseURL`)      | Default Redis URL (Redis URL of the default query)             | `redis://localhost:6379` |
