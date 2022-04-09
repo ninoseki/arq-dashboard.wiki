@@ -1,12 +1,14 @@
-Configuration should be stored in environment variables, or in a `.env` file.  
+Configuration should be stored in environment variables, or in a `.env` file.
 
 ## Configuration items
 
 | Name                          | Type                       | Desc.                                                          | Default                  |
 |-------------------------------|----------------------------|----------------------------------------------------------------|--------------------------|
 | ARQ_DASHBOARD_REDIS_URL       | `str` (`DatabaseURL`)      | Default Redis URL (Redis URL of the default query)             | `redis://localhost:6379` |
-| ARQ_DASHBOARD_MAX_AT_ONCE     | `Optional[int]`            | Maximum number of concurrently running tasks at any given time | `None`                   |
+| ARQ_DASHBOARD_MAX_AT_ONCE     | `Optional[int]`            | Maximum number of concurrently running tasks at any given time | 10                       |
 | ARQ_DASHBOARD_MAX_PER_SECONDS | `Optional[int]`            | Number of tasks spawned per second                             | `None`                   |
+| ARQ_CACHE_TTL                 | `int`                      | Max time (seconds) for which a cached result is valid          | 60                       |
+| ARQ_CACHE_SIZE                | `int`                      | Max number of results that are cached                          | 32                       |
 | ARQ_DESERIALIZER              | `Optional[Deserializer]`   | Function that deserializes bytes into Python objects.          | `None`                   |
 | ARQ_QUEUES                    | `Dict[str, RedisSettings]` |                                                                |                          |
 
